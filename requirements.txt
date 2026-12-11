@@ -1,0 +1,12 @@
+# Core package to download YouTube videos, playlists, and channels from a link
+# and extract/convert audio to MP3 (using FFmpeg)
+yt-dlp
+
+# Optional: Allows yt-dlp to embed metadata (title, artist, album) and thumbnails into MP3 files
+mutagen
+
+# Optional: Python audio manipulation library (useful if converting/editing audio in custom Python scripts)
+pydub
+
+# Optional: Python wrapper for FFmpeg commands
+ffmpeg-python
